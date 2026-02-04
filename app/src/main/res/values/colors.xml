@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="yt_red">#FF0000</color>
+    <color name="yt_black">#0F0F0F</color>
+    <color name="yt_white">#FFFFFF</color>
+    <color name="yt_gray">#606060</color>
+    <color name="yt_light_gray">#F2F2F2</color>
+    <color name="yt_ripple">#1A000000</color>
+    
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF0000</color> <!-- Replaced with YT Red -->
+    <color name="purple_700">#CC0000</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#0F0F0F</color>
+    <color name="white">#FFFFFF</color>
+</resources>
